@@ -8,3 +8,5 @@ Welcome to the Gra_Dla_Taty wiki!
 4. Zmienne i [metody statyczne](http://www.learncpp.com/cpp-tutorial/812-static-member-functions/)
 5. Model zdarzeń oparty o słowa kluczowe "delegate" i "event" [Dokumentacja Micrsoft na ten temat](https://msdn.microsoft.com/pl-pl/library/ms235237.aspx)
 6. Użycie klasy [Map](http://www.cplusplus.com/reference/map/map/) z bibliotek STL w celu przechowywania zbioru utworzonych postaci
+
+## [Inna strona](https://github.com/chrapkus/Gra_Dla_Taty/wiki/A-to-jest-inna-strona)
