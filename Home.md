@@ -7,4 +7,4 @@ Welcome to the Gra_Dla_Taty wiki!
 3. Instrukcja C++ "Typdef"
 4. Zmienne i metody statyczne
 5. Model zdarzeń oparty o słowa kluczowe "delegate" i "event"
-6. Użycie klasy map z bibliotek STL w celu przechowywania zbioru utworzonych postaci
+6. Użycie klasy [Map](http://www.cplusplus.com/reference/map/map/) z bibliotek STL w celu przechowywania zbioru utworzonych postaci
