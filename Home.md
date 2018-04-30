@@ -6,5 +6,5 @@ Welcome to the Gra_Dla_Taty wiki!
 2. Polimorfizm zbudowany na bazie klasy "Character"
 3. Instrukcja C++ [Typedef](http://www.cplusplus.com/doc/tutorial/other_data_types/)
 4. Zmienne i metody statyczne
-5. Model zdarzeń oparty o słowa kluczowe "delegate" i "event"
+5. Model zdarzeń oparty o słowa kluczowe "delegate" i "event" [Dokumentacja Micrsoft na ten temat](https://msdn.microsoft.com/pl-pl/library/ms235237.aspx)
 6. Użycie klasy [Map](http://www.cplusplus.com/reference/map/map/) z bibliotek STL w celu przechowywania zbioru utworzonych postaci
